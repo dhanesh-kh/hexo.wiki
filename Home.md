@@ -1,1 +1,1 @@
-Welcome to the hexo wiki!
+Index
