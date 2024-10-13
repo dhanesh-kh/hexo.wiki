@@ -1,13 +1,16 @@
-# Epic 1: Navigation
+# 1.1 Epic 1: Navigation
 
 **Objective**  
 Create a static website that organizes and displays Markdown documentation files in a structured, user-navigable format.
 
+#### Acceptance Criteria
+- Site navigation that enables easy access to various topics.
+- Clear labels, structure, and consistent navigation elements.
+
 ---
 
-## User Stories
+## 1.1.1 User Story 1: Site Layout & Homepage
 
-### User Story 1: Site Layout & Homepage
 **As a user,** I want a home page that provides an overview of the site’s structure and available documentation.
 
 #### Acceptance Criteria
@@ -16,7 +19,8 @@ Create a static website that organizes and displays Markdown documentation files
 
 ---
 
-### User Story 2: Header Navigation
+## 1.1.2 User Story 2: Header Navigation
+
 **As a user,** I want the header to list all main topics for easy navigation to avoid scrolling.
 
 #### Acceptance Criteria
@@ -25,7 +29,8 @@ Create a static website that organizes and displays Markdown documentation files
 
 ---
 
-### User Story 3: Browser Tab Title
+## 1.1.3 User Story 3: Browser Tab Title
+
 **As a user,** I want the browser tab title to reflect the name of the page I am currently viewing, so I can easily identify open pages.
 
 #### Acceptance Criteria
